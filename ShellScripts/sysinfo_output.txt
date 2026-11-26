@@ -1,0 +1,25 @@
+================================
+       SYSTEM INFORMATION
+================================
+Name: Manas Singh Airy
+Roll Number: 2601420037
+Date: Thu Nov 26 14:32:49 UTC 2026
+
+CPU Model:
+Model name:                              Intel(R) Core(TM) i7-14650HX
+Physical Cores:
+12
+Logical CPUs:
+24
+
+Memory Information:
+Total Memory: 11Gi
+Used Memory: 585Mi
+
+Top 3 Processes by CPU Usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          98  0.0  0.1  35032 12244 ?        Ss   14:11   0:00 /usr/lib/systemd/systemd-udevd
+root           1  0.0  0.1  24520 15664 ?        Ss   14:11   0:00 /sbin/init
+root         197  0.0  0.2  44096 29748 ?        Ss   14:11   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+
+Report generated successfully.
