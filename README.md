@@ -25,3 +25,11 @@ https://github.com/manas-dscode
 ## LinkedIn Profile
 
 https://www.linkedin.com/in/manas-singh-airy-43094641a/
+
+## Screenshots
+
+![GitHub Profile](Screenshots/github_profile.png)
+
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
+
+![Backup Demo](Screenshots/backup_demo.png)
