@@ -1,7 +1,7 @@
 # My Learning Roadmap
 
 ## Semester 1
-- Learn C++ programming fundamentals.
+- Learn Python programming fundamentals.
 - Understand Linux and basic terminal commands.
 - Practise Git and GitHub.
 - Complete the Developer Ecosystem Portfolio project.
