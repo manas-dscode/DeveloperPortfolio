@@ -1,43 +1,4 @@
-total 32
-drwxr-x--- 4 manas_airy manas_airy 4096 Nov 26 14:20 .
-drwxr-xr-x 3 root       root       4096 Nov 26 14:11 ..
--rw-r--r-- 1 manas_airy manas_airy  220 Nov 26 14:11 .bash_logout
--rw-r--r-- 1 manas_airy manas_airy 3771 Nov 26 14:11 .bashrc
-drwxr-x--- 4 manas_airy manas_airy 4096 Nov 26 14:13 .cache
-drwxr-x--- 3 manas_airy manas_airy 4096 Nov 26 14:13 .config
--rw-r--r-- 1 manas_airy manas_airy   59 Nov 26 14:20 .gitconfig
--rw-rw-r-- 1 manas_airy manas_airy    0 Nov 26 14:13 .motd_shown
--rw-r--r-- 1 manas_airy manas_airy  807 Nov 26 14:11 .profile
-USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.0  0.1  24520 15664 ?        Ss   14:11   0:00 /sbin/init
-root           2  0.0  0.0   3820  2524 hvc0     Sl+  14:11   0:00 /init
-root           3  0.0  0.0   3680  2220 hvc0     S+   14:11   0:00 init-watcher
-root           7  0.0  0.0   3852  2448 hvc0     Sl+  14:11   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          57  0.0  0.1  50416 16872 ?        S<s  14:11   0:00 /usr/lib/systemd/systemd-journald
-systemd+      91  0.0  0.1  22416 14488 ?        Ss   14:11   0:00 /usr/lib/systemd/systemd-resolved
-root          98  0.1  0.1  35032 12244 ?        Ss   14:11   0:00 /usr/lib/systemd/systemd-udevd
-root         183  0.0  0.0   2888  1948 ?        Ss   14:11   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-root         191  0.0  0.0   4472  3120 ?        Ss   14:11   0:00 /usr/sbin/cron -f -P
-Filesystem      Size  Used Avail Use% Mounted on
-none            5.8G     0  5.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
-/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
-none            5.8G  4.0K  5.8G   1% /mnt/wsl
-drivers         953G  232G  721G  25% /usr/lib/wsl/drivers
-/dev/sdd       1007G  1.3G  955G   1% /
-none            5.8G   36K  5.8G   1% /mnt/wslg
-none            5.8G     0  5.8G   0% /usr/lib/wsl/lib
-rootfs          5.8G  3.4M  5.8G   1% /init
-none            5.8G  592K  5.8G   1% /run
-none            5.8G     0  5.8G   0% /run/lock
-none            5.8G     0  5.8G   0% /run/shm
-none            5.8G   80K  5.8G   1% /mnt/wslg/versions.txt
-none            5.8G   80K  5.8G   1% /mnt/wslg/doc
-tmpfs           5.8G     0  5.8G   0% /tmp
-none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
-none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
-tmpfs           1.2G   12K  1.2G   1% /run/user/1000
-C:\             953G  232G  721G  25% /mnt/c
-               total        used        free      shared  buff/cache   available
-Mem:            11Gi       588Mi        10Gi       4.2Mi       277Mi        10Gi
-Swap:          3.0Gi          0B       3.0Gi
+ls -la ~ > Linux/commands_output.txt
+ps aux | head -10 >> Linux/commands_output.txt
+df -h >> Linux/commands_output.txt
+free -h >> Linux/commands_output.txt
